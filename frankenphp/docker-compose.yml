@@ -1,0 +1,7 @@
+services:
+  octane-frankenphp:
+    build: .
+    container_name: octane-frankenphp
+    ports:
+      - "8001:8000"
+    restart: unless-stopped

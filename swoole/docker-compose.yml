@@ -1,0 +1,7 @@
+services:
+  octane-swoole:
+    build: .
+    container_name: octane-swoole
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

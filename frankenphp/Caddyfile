@@ -1,0 +1,12 @@
+{
+    frankenphp {
+        num_threads 16
+        max_threads 16
+    }
+}
+
+:8000 {
+    root * /app/public
+    encode zstd br gzip
+    php_server
+}
